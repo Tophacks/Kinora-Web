@@ -1,6 +1,6 @@
-# Kinora
-Public website for Kinora Social, Enterprise and Research. Static HTML/CSS; no secrets, accounts or private engine code.
+# Kinora Web
+Public website for Kinora Social, Enterprise and Research. Static HTML/CSS; no credentials or private engine implementation.
 
-Run `python -m http.server 8000` from this repository and visit http://localhost:8000. Deploy as a static site with framework preset Other, no build command, output directory `.`.
+Run `python -m http.server 8000` and open http://localhost:8000. Deploy as static files (framework preset Other, no build command, output directory `.`). No domain or deployment has been configured here.
 
-Research and enterprise capabilities are described as goals or prototypes unless independently validated. No customer or medical claims.
+Product and research directions are not statements of production availability or validated performance. Review branding, contact and legal pages before public launch.
